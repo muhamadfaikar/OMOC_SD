@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OMOC New Edition - Pendaftaran</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        .gradient-bg { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); }
+        .card-shadow { box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04); }
+        .pulse-animation { animation: pulse 2s infinite; }
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+        .bounce-in { animation: bounceIn 0.8s ease-out; }
+        @keyframes bounceIn {
+            0% { transform: scale(0.3); opacity: 0; }
+            50% { transform: scale(1.05); }
+            70% { transform: scale(0.9); }
+            100% { transform: scale(1); opacity: 1; }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 min-h-screen">
+    <!-- Header -->
+    <header class="gradient-bg text-white py-8">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-4xl md:text-5xl font-bold mb-4 bounce-in">🏆 OMOC NEW EDITION</h1>
+            <p class="text-xl md:text-2xl font-medium opacity-90">Online Math Olympiad Class</p>
+            <p class="text-lg mt-2 opacity-80">Materi OSN Matematika SD untuk Pemula</p>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-4 py-12">
+        <div class="max-w-4xl mx-auto">
+            <!-- New Features Banner -->
+            <div class="bg-gradient-to-r from-yellow-400 to-orange-500 text-white rounded-2xl p-6 mb-8 card-shadow">
+                <h2 class="text-2xl font-bold mb-4">🎉 Fitur Baru yang Menakjubkan!</h2>
+                <div class="grid md:grid-cols-2 gap-4">
+                    <div class="flex items-center space-x-3">
+                        <span class="text-2xl">📹</span>
+                        <span class="font-semibold">8x Zoom Meet (sebelumnya 4x)</span>
+                    </div>
+                    <div class="flex items-center space-x-3">
+                        <span class="text-2xl">⚡</span>
+                        <span class="font-semibold">Quiz OMOC Power Drills (2x/minggu)</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-8">
+                <!-- Left Column - Program Details -->
+                <div class="space-y-6">
+                    <!-- Fasilitas -->
+                    <div class="bg-white rounded-2xl p-6 card-shadow">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-4 flex items-center">
+                            <span class="text-2xl mr-3">✨</span>
+                            Fasilitas Lengkap
+                        </h3>
+                        <ul class="space-y-3">
+                            <li class="flex items-start space-x-3">
+                                <span class="text-green-500 font-bold">✅</span>
+                                <span>Materi sesuai silabus terkini</span>
+                            </li>
+                            <li class="flex items-start space-x-3">
+                                <span class="text-green-500 font-bold">✅</span>
+                                <span>Catatan lengkap setiap pertemuan</span>
+                            </li>
+                            <li class="flex items-start space-x-3">
+                                <span class="text-green-500 font-bold">✅</span>
+                                <span>Rekaman video untuk belajar ulang</span>
+                            </li>
+                            <li class="flex items-start space-x-3">
+                                <span class="text-green-500 font-bold">✅</span>
+                                <span>Grup diskusi eksklusif</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Pengajar -->
+                    <div class="bg-white rounded-2xl p-6 card-shadow">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-4 flex items-center">
+                            <span class="text-2xl mr-3">👨‍🏫</span>
+                            Pengajar Berpengalaman
+                        </h3>
+                        <div class="space-y-4">
+                            <div class="flex items-center space-x-4">
+                                <div class="w-12 h-12 bg-blue-500 rounded-full flex items-center justify-center text-white font-bold">
+                                    MF
+                                </div>
+                                <div>
+                                    <p class="font-semibold text-gray-800">M. Faikar M. A</p>
+                                    <p class="text-sm text-gray-600">Pengajar Berpengalaman</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <div class="w-12 h-12 bg-pink-500 rounded-full flex items-center justify-center text-white font-bold">
+                                    E
+                                </div>
+                                <div>
+                                    <p class="font-semibold text-gray-800">Elsa</p>
+                                    <p class="text-sm text-gray-600">Pengajar Baru! 🌟</p>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="mt-4 text-sm text-gray-600 italic">
+                            Kolaborasi pengalaman dan metode mengajar terbaik untuk hasil maksimal!
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Right Column - Schedule & Registration -->
+                <div class="space-y-6">
+                    <!-- Jadwal -->
+                    <div class="bg-white rounded-2xl p-6 card-shadow">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-4 flex items-center">
+                            <span class="text-2xl mr-3">📅</span>
+                            Jadwal Kelas
+                        </h3>
+                        <div class="space-y-3">
+                            <div class="flex items-center justify-between p-3 bg-blue-50 rounded-lg">
+                                <span class="font-semibold text-blue-800">Senin</span>
+                                <span class="text-blue-600">19.00 - 20.30 WIB</span>
+                            </div>
+                            <div class="flex items-center justify-between p-3 bg-purple-50 rounded-lg">
+                                <span class="font-semibold text-purple-800">Kamis</span>
+                                <span class="text-purple-600">18.30 - 20.00 WIB</span>
+                            </div>
+                        </div>
+                        <div class="mt-4 p-4 bg-green-50 rounded-lg text-center">
+                            <p class="text-green-800 font-semibold">Mulai: 1 September 2025</p>
+                        </div>
+                    </div>
+
+                    <!-- Investasi -->
+                    <div class="bg-gradient-to-br from-green-500 to-green-600 text-white rounded-2xl p-6 card-shadow">
+                        <h3 class="text-2xl font-bold mb-4 flex items-center">
+                            <span class="text-2xl mr-3">💰</span>
+                            Investasi Terjangkau
+                        </h3>
+                        <div class="text-center">
+                            <p class="text-4xl font-bold mb-2">Rp 200.000</p>
+                            <p class="text-lg opacity-90">untuk 8x pertemuan + bonus quiz!</p>
+                            <p class="text-sm mt-2 opacity-80">Hanya Rp 25.000 per pertemuan</p>
+                        </div>
+                    </div>
+
+                    <!-- Registration Button -->
+                    <div class="bg-white rounded-2xl p-6 card-shadow text-center">
+                        <h3 class="text-xl font-bold text-gray-800 mb-4">Siap Bergabung?</h3>
+                        <button 
+                            onclick="openRegistration()" 
+                            class="w-full bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-white font-bold py-4 px-8 rounded-xl text-lg transition-all duration-300 transform hover:scale-105 pulse-animation"
+                        >
+                            🚀 DAFTAR SEKARANG
+                        </button>
+                        <p class="text-sm text-gray-600 mt-3">
+                            <em>"Preparation is The Art of Conquering Challenges"</em>
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Call to Action -->
+            <div class="mt-12 text-center bg-white rounded-2xl p-8 card-shadow">
+                <h2 class="text-3xl font-bold text-gray-800 mb-4">
+                    Ayo Raih Prestasi Bersama OMOC New Edition! 🏆
+                </h2>
+                <p class="text-lg text-gray-600 mb-6">
+                    Bergabunglah dengan ribuan siswa yang telah merasakan manfaat pembelajaran matematika olimpiade bersama kami.
+                </p>
+                <div class="flex flex-wrap justify-center gap-4">
+                    <div class="flex items-center space-x-2 bg-blue-50 px-4 py-2 rounded-lg">
+                        <span class="text-blue-500">📚</span>
+                        <span class="text-blue-800 font-semibold">Materi Berkualitas</span>
+                    </div>
+                    <div class="flex items-center space-x-2 bg-green-50 px-4 py-2 rounded-lg">
+                        <span class="text-green-500">🎯</span>
+                        <span class="text-green-800 font-semibold">Metode Terpercaya</span>
+                    </div>
+                    <div class="flex items-center space-x-2 bg-purple-50 px-4 py-2 rounded-lg">
+                        <span class="text-purple-500">🏅</span>
+                        <span class="text-purple-800 font-semibold">Hasil Maksimal</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8 mt-12">
+        <div class="container mx-auto px-4 text-center">
+            <p class="text-lg font-semibold mb-2">OMOC New Edition</p>
+            <p class="text-gray-400">Mempersiapkan generasi juara matematika Indonesia</p>
+        </div>
+    </footer>
+
+    <!-- Registration Modal -->
+    <div id="registrationModal" class="fixed inset-0 bg-black bg-opacity-50 hidden items-center justify-center z-50 p-4">
+        <div class="bg-white rounded-2xl p-8 max-w-md w-full card-shadow">
+            <div class="text-center">
+                <h3 class="text-2xl font-bold text-gray-800 mb-4">🎉 Pendaftaran OMOC</h3>
+                <p class="text-gray-600 mb-6">Klik tombol di bawah untuk melanjutkan pendaftaran melalui link resmi kami.</p>
+                <a 
+                    href="https://linktr.ee/DaftarOMOC" 
+                    target="_blank"
+                    class="inline-block w-full bg-gradient-to-r from-green-500 to-green-600 hover:from-green-600 hover:to-green-700 text-white font-bold py-3 px-6 rounded-xl text-lg transition-all duration-300 transform hover:scale-105 mb-4"
+                >
+                    🔗 Buka Link Pendaftaran
+                </a>
+                <button 
+                    onclick="closeRegistration()" 
+                    class="w-full bg-gray-200 hover:bg-gray-300 text-gray-800 font-semibold py-2 px-4 rounded-lg transition-colors duration-200"
+                >
+                    Tutup
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function openRegistration() {
+            document.getElementById('registrationModal').classList.remove('hidden');
+            document.getElementById('registrationModal').classList.add('flex');
+        }
+
+        function closeRegistration() {
+            document.getElementById('registrationModal').classList.add('hidden');
+            document.getElementById('registrationModal').classList.remove('flex');
+        }
+
+        // Close modal when clicking outside
+        document.getElementById('registrationModal').addEventListener('click', function(e) {
+            if (e.target === this) {
+                closeRegistration();
+            }
+        });
+
+        // Add scroll animations
+        window.addEventListener('scroll', function() {
+            const elements = document.querySelectorAll('.card-shadow');
+            elements.forEach(element => {
+                const elementTop = element.getBoundingClientRect().top;
+                const elementVisible = 150;
+                
+                if (elementTop < window.innerHeight - elementVisible) {
+                    element.style.opacity = '1';
+                    element.style.transform = 'translateY(0)';
+                }
+            });
+        });
+
+        // Initialize animations
+        document.addEventListener('DOMContentLoaded', function() {
+            const cards = document.querySelectorAll('.card-shadow');
+            cards.forEach((card, index) => {
+                card.style.opacity = '0';
+                card.style.transform = 'translateY(20px)';
+                card.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+                
+                setTimeout(() => {
+                    card.style.opacity = '1';
+                    card.style.transform = 'translateY(0)';
+                }, index * 100);
+            });
+        });
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'972aba8c0027db42',t:'MTc1NTc4NTU4MS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
